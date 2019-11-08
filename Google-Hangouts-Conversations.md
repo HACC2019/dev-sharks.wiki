@@ -9,11 +9,6 @@ Oct 29, 10:33 AM
 Great job Jaime.
 Jason • Oct 29, 10:37 AM
  
-Oct 29, 10:38 AM
- 
- 
-Oct 29, 10:39 AM
- 
 Much love jaime.
 Monet • Oct 29, 10:39 AM
 😊
@@ -48,8 +43,8 @@ Mon, 6:30 PM
  
 I can ask my roommate when I get home about database coding - He's a CS major.
 Monet • Mon, 6:31 PM
-stun finished the database. at this point i just want to figure out how to make an app that connects to the database.
-*Tsun
+Tsun finished the database. at this point i just want to figure out how to make an app that connects to the database that Tsun made
+
 awesome
 Mon, 6:31 PM
  
@@ -58,11 +53,14 @@ Monet • Mon, 6:32 PM
 currently searching through these projects on salesforce
 https://trailhead.salesforce.com/projects
 Mon, 7:05 PM
+
 i found this *secret*
+
 Mon, 7:45 PM
  
 Did you find it on the salesforce site? Are You able to alter the template?
 Jason • Mon, 7:49 PM
+
 I didnt find it on the salesforce site, but yes you can alter it. There are a ton of templates and this site allows you to create web forms for data collection
 only problem is i need to see if there is a way to submit this in the "coding format" they need
 Mon, 7:56 PM
@@ -70,6 +68,7 @@ Mon, 7:56 PM
 There's a Saleforce integration option for this solution however
 "To use our Salesforce form integration, your organization must use the Performance, Unlimited, Developer, or Enterprise Editions of Salesforce"
 Jason • Mon, 8:02 PM
+
 yeah. either way, they're going to have to pay to use any app created in salesforce. The *stack solution looks easier to create
 looks like you just edit fields and it can save and transfer the data to all kinds of things, pdf, other forms, reports
 Mon, 8:04 PM
